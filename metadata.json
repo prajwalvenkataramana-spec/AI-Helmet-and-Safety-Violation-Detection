@@ -1,0 +1,6 @@
+{
+  "name": "AI Helmet Safety Violation Monitor",
+  "description": "Intelligent traffic safety monitoring platform for automated helmet compliance, triple-riding detection, ANPR license plate recognition, violation case management, and AI-assisted safety reporting.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
